@@ -58,7 +58,7 @@
 ### 개인 앱
 
 - **[지잉 (ziiing)](https://apps.apple.com/kr/app/%EC%A7%80%EC%9E%89/id6809268356)** — 생각날 때 톡, 한 번 누르면 친구·연인에게 닿는 초미니 소셜 앱 (App Store 서비스 중)
-- **오시오디 (osiodi)** — iOS 앱 (출시 준비 중)
+- **[오시오디 (osiodi)](https://apps.apple.com/kr/app/%EC%98%A4%EC%8B%9C%EC%98%A4%EB%94%94/id6821275233)** — 기록할수록 쌓이는 내 옷장 관리 앱 (App Store 서비스 중)
 
 ### 링크
 

@@ -34,7 +34,7 @@ export const COPY = {
     status: { live: 'running', prep: 'building' },
     items: [
       { id: 'ziiing', name: '지잉', live: true, desc: '생각날 때 톡, 한 번 누르면 친구·연인에게 닿는 초미니 소셜 앱' },
-      { id: 'osiodi', name: '오시오디', live: false, desc: 'iOS 앱 · 출시 준비 중' },
+      { id: 'osiodi', name: '오시오디', live: true, desc: '기록할수록 쌓이는 내 옷장 관리 앱' },
     ],
     footer: (live, prep) => `# 개인 앱 — 서비스 중 ${live}개 · 준비 중 ${prep}개`,
   },
